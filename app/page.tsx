@@ -69,7 +69,7 @@ export default function LoginPage() {
             <li>· 8 大實用文類，AI 即時生成高難度情境題</li>
             <li>· 標準原稿紙作答，交卷後即時批改並標註格式錯誤</li>
             <li className="flex items-center gap-1 text-emerald-700/80">
-              <ShieldCheck size={12} /> 老師請以 admin 登入後台
+              <ShieldCheck size={12} /> AI審批
             </li>
           </ul>
         </form>
