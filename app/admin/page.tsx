@@ -24,7 +24,10 @@ export default function AdminPage() {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/admin/submissions", { headers: { "x-admin-name": ADMIN_NAME }, cache: "no-store" });
+      const res = await fetch(`/api/admin/submissions?t=${Date.now()}`, {
+        headers: { "x-admin-name": ADMIN_NAME },
+        cache: "no-store",
+      });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "讀取失敗");
       setRows(data.submissions);
